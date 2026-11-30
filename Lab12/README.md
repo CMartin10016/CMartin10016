@@ -7,7 +7,7 @@ Instructions for this lab: https://pattonsgirl.github.io/CEG2350/Labs/Lab12/Inst
 
 ## Part 0 Answers:
 
-Describe your branch methodology and what branches will have what work.
+Each part has its own branch consisting of the work in that part as well as all previous parts. Branches will be created for each part and then merged after completion.
 
 ## Part 1 - Networking Basics
 
@@ -15,14 +15,14 @@ Describe your branch methodology and what branches will have what work.
 
 | Command                                                | Description | Resource |
 |--------------------------------------------------------|-------------|----------|
-| `hostname`                                             |             | [Resource Description](Resource URL HERE)         |
-| `ipconfig` (Powershell)                                   |             | [Resource Description](Resource URL HERE)         |
-| `ifconfig`                                             |             | [Resource Description](Resource URL HERE)         |
-| `ip a`                                                 |             | [Resource Description](Resource URL HERE)         |
-| `route`                                                |             | [Resource Description](Resource URL HERE)         |
-| `iptables -L`                                          |             | [Resource Description](Resource URL HERE)         |
-| `Invoke-RestMethod ifconfig.me` (Powershell)              |             | [Resource Description](Resource URL HERE)         |
-| `curl <IP_or_hostname>`                                |             | [Resource Description](Resource URL HERE)         |
+| `hostname`                                             |  Display or change the name of the system's host           | [man page for hostname](https://man7.org/linux/man-pages/man1/hostname.1.html)         |
+| `ipconfig` (Powershell)                                   |  Displays information about network/IP configuration           | [Website that describes more commonly used commands for powershell](https://www.pdq.com/blog/what-is-the-powershell-equivalent-of-ipconfig/)         |
+| `ifconfig`                                             |  Displays information about network/IP configuration           | [Describes the purpose of ipconfig](https://www.scaler.com/topics/ipconfig-command-in-linux/)         |
+| `ip a`                                                 |  Shows all IPs associated with the network's devices           | [Guide for the ip command](https://www.geeksforgeeks.org/linux-unix/ip-command-in-linux-with-examples/)         |
+| `route`                                                |  Shows/edits network routing           | [Guide for the route command](https://www.geeksforgeeks.org/linux-unix/route-command-in-linux-with-examples/)         |
+| `iptables -L`                                          | Lists all current firewall rules            | [Guide for using iptables](https://www.geeksforgeeks.org/linux-unix/iptables-command-in-linux-with-examples/)         |
+| `Invoke-RestMethod ifconfig.me` (Powershell)              |  Returns user's public IP           | [Explains how to use this specific command](https://docs.ipconfig.io/guides/get-your-public-ip-in-powershell)         |
+| `curl <IP_or_hostname>`                                |             | []()         |
 | `curl ifconfig.me` OR `curl ipinfo.io`                 |             | [Resource Description](Resource URL HERE)         |
 | `ping <IP_or_hostname>`                                |             | [Resource Description](Resource URL HERE)         |
 | `nslookup <IP_or_hostname>`                            |             | [Resource Description](Resource URL HERE)         |
