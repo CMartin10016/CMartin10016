@@ -35,29 +35,72 @@ Each part has its own branch consisting of the work in that part as well as all 
 
 ### Network Info
 
-### Network Info for <Your OS Here> on <Network description if using wired ethernet or wireless SSID - ex: home ethernet or WSU_Secure>
+### Network Info for Windows on WSU_Secure
 
 1. Insert image or code block containing a summary of the system's network information.
+
+PS C:\Users\1n21g> ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter Ethernet 2:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::2e43:fdb6:9dfc:326c%10
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : wright.edu
+   Link-local IPv6 Address . . . . . : fe80::6e8a:773:901f:3c86%4
+   IPv4 Address. . . . . . . . . . . : 10.17.219.143
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 10.17.0.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
 
 2. Use the network info and other commands to fill in the following table for the system's network information:
 
 | Setting                                           | Value |
 |---------------------------------------------------|-------|
-| Hostname of the device                            |       |
-| MAC address of the NIC                            |       |
-| Private IPv4 address                              |       |
-| Subnet mask                                        |       |
-| Gateway address                                    |       |
-| DHCP enabled? (y/n)                                |       |
-| DHCP address (if yes)                              |       |
-| DNS server address                                 |       |
-| Public IPv4 address for devices on network         |       |
+| Hostname of the device                            | workcomputer      |
+| MAC address of the NIC                            | 28:6B:35:E3:87:53      |
+| Private IPv4 address                              | 10.17.219.143      |
+| Subnet mask                                        | 255.255.0.0      |
+| Gateway address                                    | 10.17.0.1      |
+| DHCP enabled? (y/n)                                | y      |
+| DHCP address (if yes)                              | 10.17.0.2      |
+| DNS server address                                 | 130.108.128.200      |
+| Public IPv4 address for devices on network         | 130.108.104.152      |
 
 ### Network Info for AWS Instance with Elastic IPv4 Address on an AWS VPC (Virtual Private Cloud)
 
 1. Insert image or code block containing a summary of the system's network information.
 
-2. Use the network info and other commands to fill in the following table for the system's network information:
+  
+
+3. Use the network info and other commands to fill in the following table for the system's network information:
 
 | Setting                                           | Value |
 |---------------------------------------------------|-------|
