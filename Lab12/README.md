@@ -22,15 +22,15 @@ Each part has its own branch consisting of the work in that part as well as all 
 | `route`                                                |  Shows/edits network routing           | [Guide for the route command](https://www.geeksforgeeks.org/linux-unix/route-command-in-linux-with-examples/)         |
 | `iptables -L`                                          | Lists all current firewall rules            | [Guide for using iptables](https://www.geeksforgeeks.org/linux-unix/iptables-command-in-linux-with-examples/)         |
 | `Invoke-RestMethod ifconfig.me` (Powershell)              |  Returns user's public IP           | [Explains how to use this specific command](https://docs.ipconfig.io/guides/get-your-public-ip-in-powershell)         |
-| `curl <IP_or_hostname>`                                |             | []()         |
-| `curl ifconfig.me` OR `curl ipinfo.io`                 |             | [Resource Description](Resource URL HERE)         |
-| `ping <IP_or_hostname>`                                |             | [Resource Description](Resource URL HERE)         |
-| `nslookup <IP_or_hostname>`                            |             | [Resource Description](Resource URL HERE)         |
-| `traceroute <IP_or_hostname>`                          |             | [Resource Description](Resource URL HERE)         |
-| `tracert <IP_or_hostname>` (Powershell)                |             |  [Resource Description](Resource URL HERE)        |
-| `netstat -an \| grep ESTABLISHED`                       |             |  [Resource Description](Resource URL HERE)        |
-| `nmap -p <IP_or_hostname>`                             |             | [Resource Description](Resource URL HERE)         |
-| `tcpdump -i <networkinterface> -n host <IP_or_hostname>` |          |  [Resource Description](Resource URL HERE)        |
+| `curl <IP_or_hostname>`                                | Fetches data from server given            | [Guide on how to use curl](https://www.geeksforgeeks.org/linux-unix/curl-command-in-linux-with-examples/)         |
+| `curl ifconfig.me` OR `curl ipinfo.io`                 | Gets user's public IP            | [Explains how to use curl to get IP](https://linuxconfig.org/how-to-use-curl-to-get-public-ip-address)         |
+| `ping <IP_or_hostname>`                                | Sends a test message to a server            | [Guide for using ping](https://www.geeksforgeeks.org/linux-unix/ping-command-in-linux-with-examples/)         |
+| `nslookup <IP_or_hostname>`                            | Fetches DNS server info            | [Explains how to use nslookup](https://www.relianoid.com/resources/knowledge-base/misc/nslookup-command-cheatsheet/)         |
+| `traceroute <IP_or_hostname>`                          | Prints the route taken by packets            | [Manual documentation for traceroute](https://www.ibm.com/docs/en/aix/7.2.0?topic=t-traceroute-command)         |
+| `tracert <IP_or_hostname>` (Powershell)                | Prints the route taken by packets (powershell equivalent)            |  [Guide on using tracert](https://support.microsoft.com/en-us/windows/experience/how-to-use-tracert-to-troubleshoot-tcp-ip-problems-in-windows)        |
+| `netstat -an \| grep ESTABLISHED`                       | Shows established TCP connections            |  [Cheatsheet for using netstat](https://linuxize.com/cheatsheet/netstat/)        |
+| `nmap -p <IP_or_hostname>`                             | Scans network for all hosts            | [nmap man page](https://linux.die.net/man/1/nmap)         |
+| `tcpdump -i <networkinterface> -n host <IP_or_hostname>` | Analyze ongoing network traffic         |  [Guide to using tcpdump](https://www.redhat.com/en/blog/introduction-using-tcpdump-linux-command-line)        |
 
 
 ### Network Info
