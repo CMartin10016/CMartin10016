@@ -98,21 +98,38 @@ Ethernet adapter Bluetooth Network Connection:
 
 1. Insert image or code block containing a summary of the system's network information.
 
-  
+ubuntu@ceg2350-sandbox:~$ ifconfig
+enX0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 9001
+        inet 10.0.0.25  netmask 255.255.255.0  broadcast 10.0.0.255
+        inet6 fe80::15:6bff:fe6b:fd7d  prefixlen 64  scopeid 0x20<link>
+        ether 02:15:6b:6b:fd:7d  txqueuelen 1000  (Ethernet)
+        RX packets 8312  bytes 3311508 (3.3 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 6860  bytes 720608 (720.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 220  bytes 21792 (21.7 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 220  bytes 21792 (21.7 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0  
 
 3. Use the network info and other commands to fill in the following table for the system's network information:
 
 | Setting                                           | Value |
 |---------------------------------------------------|-------|
-| Hostname of the device                            |       |
-| MAC address of the NIC                            |       |
-| Private IPv4 address                              |       |
-| Subnet mask                                        |       |
-| Gateway address                                    |       |
-| DHCP enabled? (y/n)                                |       |
-| DHCP address (if yes)                              |       |
-| DNS server address                                 |       |
-| Public IPv4 address for devices on network         |       |
+| Hostname of the device                            | ceg2350-sandbox      |
+| MAC address of the NIC                            | 02:15:6b:6b:fd:7d      |
+| Private IPv4 address                              | 10.0.0.25      |
+| Subnet mask                                        | 255.255.255.0      |
+| Gateway address                                    | 10.0.0.1      |
+| DHCP enabled? (y/n)                                | n      |
+| DHCP address (if yes)                              | N/A      |
+| DNS server address                                 | 112.45.172.35      |
+| Public IPv4 address for devices on network         | 35.172.45.112      |
 
 ## Part 2 - Socket Programming
 
