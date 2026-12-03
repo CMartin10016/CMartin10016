@@ -7,6 +7,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
+// Describes the client that will be connected to
 public class EchoClient {
     static final String HOST = "YOUR.AWS.PUBLIC.IP"; // Replace with your AWS instance's public IP
     static final int PORT = 8080;                    // Must match the PORT the server is listening on
@@ -15,6 +16,7 @@ public class EchoClient {
     static volatile boolean finished = false; // true once we exit normally
 
     /** Print a timestamped log line. */
+    // Prints time and client info
     static void log(String msg) {
         System.out.println("[" + LocalTime.now().format(TIME) + "] [CLIENT] " + msg);
     }
@@ -58,6 +60,7 @@ public class EchoClient {
     /** Connect to the server. Returns a socket, or null after printing
      *  a hint about what to fix. */
     static Socket connect() {
+        // If the IP address isn't valid, then this won't work and it needs to be corrected
         if (!isIpAddress(HOST)) {
             log("ERROR: HOST is set to '" + HOST + "', which is not an IP address.");
             log("FIX: edit HOST in EchoClient.java to your AWS instance's public IP (e.g. 3.91.24.157), then recompile.");
