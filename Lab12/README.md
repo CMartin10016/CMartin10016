@@ -133,11 +133,13 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 
 ## Part 2 - Socket Programming
 
-[Link to server side source code](relative path to code within git folder)
+[Link to server side source code](https://github.com/CMartin10016/CMartin10016/blob/main/Lab12/EchoServer.java)
 
-[Link to client side source code](relative path to code within git folder)
+[Link to client side source code](https://github.com/CMartin10016/CMartin10016/blob/main/Lab12/EchoClient.java)
 
-![Screenshot of successful running of and communication between client and server](path to image)
+![Screenshot of successful running of and communication with server](https://github.com/CMartin10016/CMartin10016/blob/main/Lab12/EchoServer_Usage.png)
+
+![Screenshot of successful running of and communication with client](https://github.com/CMartin10016/CMartin10016/blob/main/Lab12/EchoClient_Usage.png)
 
 ## Part 3 - Security
 
