@@ -46,6 +46,7 @@ public class EchoServer {
 
     /** Echo messages from one connected client until it disconnects. */
     static void handleClient(Socket clientSocket) throws IOException {
+        // Server needs client information and its own information
         String clientIp = clientSocket.getInetAddress().getHostAddress();
         int clientPort = clientSocket.getPort();
         String localIp = clientSocket.getLocalAddress().getHostAddress();
@@ -57,6 +58,8 @@ public class EchoServer {
 
         // Each message is one line of text ending in "\n".
         // TCP is a stream of bytes, so the newline marks where a message ends.
+
+        // try to use the client's socket
         try (Socket s = clientSocket;
              BufferedReader in = new BufferedReader(
                      new InputStreamReader(s.getInputStream(), StandardCharsets.UTF_8));
@@ -98,7 +101,9 @@ public class EchoServer {
             serverSocket.setReuseAddress(true);
             try {
                 serverSocket.bind(new InetSocketAddress(PORT)); // all network interfaces
-            } catch (BindException e) {
+            } 
+            // if this throws, then the port must not be valid; determine cause and give error message
+            catch (BindException e) {
                 if (String.valueOf(e.getMessage()).contains("Permission denied")) {
                     log("ERROR: not allowed to use port " + PORT + ". Ports below 1024 need root - pick a port above 1023.");
                 } else {
