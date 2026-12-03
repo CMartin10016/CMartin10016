@@ -9,7 +9,7 @@ import java.time.format.DateTimeFormatter;
 
 // Describes the client that will be connected to
 public class EchoClient {
-    static final String HOST = "YOUR.AWS.PUBLIC.IP"; // Replace with your AWS instance's public IP
+    static final String HOST = "35.172.45.112"; // Replace with your AWS instance's public IP
     static final int PORT = 8080;                    // Must match the PORT the server is listening on
 
     static final DateTimeFormatter TIME = DateTimeFormatter.ofPattern("HH:mm:ss");
