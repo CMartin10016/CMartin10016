@@ -144,7 +144,7 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 ## Part 3 - Security
 
 Screenshot of your revised Inbound Security Group rules per the lab instructions.  
-![Inbound Rules for Lab 12](relative/path/to/image)
+![Inbound Rules for Lab 12](https://github.com/CMartin10016/CMartin10016/blob/26-lab-12---part-3/Lab12/Part%203%20Incoming%20Rules.png)
 
 > Describe how you validated your rules are working - see instructions for validation parameters. 
 
