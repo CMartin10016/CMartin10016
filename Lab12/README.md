@@ -156,39 +156,24 @@ Allowing SSH from WSU IPs and this computer means that they should be able to ss
 
 1. **ICMP and Firewalls**: 
 
+The AWS instance is the only one that doesn't respond to ping, indicating that its firewall refuses the packets.
+
 2. **HTTP vs HTTPS**: 
+
+HTTPS prints out additional lines for server TLS handshakes and identification before the website is printed, because it's secured as apposed to the unsecured HTTP.
 
 3. **Raw Packet Capture**: 
 
+HTTPS secures the communication by encrypting the packets, so it's impossible to read the data when viewing it that way.
+
 4. **DNS Lookup**: 
+
+When searching for domains from IPs, all IPs gave a name.
+When searching for IPs from domain names, all domains gave at least one IP, although dns.google gave multiple IPs under the same name. This indicates that the same name can potentially refer to multiple IPs.
 
 5. **Troubleshooting**: 
 
-## Extra Credit - Tattle Tale
-
-### IPv4 Source Report
-
-| Rank  | IPv4 Address | # of Attempts |
-| ----- | ------------ | ------------- |
-| 1     |              |     |
-| 2     |              |     |
-| 3     |              |     |
-| 4     |              |     |
-| 5     |              |     |
-
-Commands to parse `csv` for report:
-
-### Username Used Report
-
-| Rank  | Username     | # of Attempts |
-| ----- | ------------ | ------------- |
-| 1     |              |     |
-| 2     |              |     |
-| 3     |              |     |
-| 4     |              |     |
-| 5     |              |     |
-
-Commands to parse `csv` for report:
+Pinging the server and attempting to grab its information with curl are ways to see if the server is truly down and what services are available.
 
 ## Part 5 - Citations / Resources
 
