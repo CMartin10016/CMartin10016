@@ -177,4 +177,11 @@ Pinging the server and attempting to grab its information with curl are ways to 
 
 ## Part 5 - Citations / Resources
 
-Add citations / resources for each assistive resource used in this lab
+Server/Client Applications: https://www.freecodecamp.org/news/how-to-execute-and-run-java-code/
+   Explained how to compile and run java code on the command line
+
+AWS Security Groups: https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html
+   Explained the purpose and meaning of firewall rules
+
+Server Testing: https://www.cloudflare.com/learning/ssl/what-is-https/
+   Explained the purpose of https and what it does
