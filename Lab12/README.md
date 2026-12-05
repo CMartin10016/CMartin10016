@@ -148,6 +148,8 @@ Screenshot of your revised Inbound Security Group rules per the lab instructions
 
 > Describe how you validated your rules are working - see instructions for validation parameters. 
 
+Allowing SSH from WSU IPs and this computer means that they should be able to ssh in (they can) but other devices cannot (which is also true). HTTP is always allowed in and Java always works.
+
 ## Part 4 - Server Testing
 
 ### Reflection responses (see instructions for prompt):
